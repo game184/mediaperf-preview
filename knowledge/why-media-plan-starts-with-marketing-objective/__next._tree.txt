@@ -1,8 +1,8 @@
-:HL["/mediaperf-preview/_next/static/chunks/2fq9xqiqdlmvz.css","style"]
+:HL["/mediaperf-preview/_next/static/chunks/1vu0j59l_ww4g.css","style"]
 :HL["/mediaperf-preview/_next/static/media/a2a942dd4d28daae-s.p.2vx-usavuz-_v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/mediaperf-preview/_next/static/media/fe99e0d97b1bdacf-s.p.2chmmw5jncpj5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/mediaperf-preview/_next/static/chunks/1ew2gu202m27z.css","style"]
+:HL["/mediaperf-preview/_next/static/chunks/2gr5ipk78rdro.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"why-media-plan-starts-with-marketing-objective","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"knowledge","h":262208,"c":"$Q2"}]]
-0:{"b":"G0DsOAgICdLr2mWMAzcIO","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"v_AaUiXYWJ6x1WrajOX_8","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
